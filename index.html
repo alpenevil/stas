@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>День рождения 🎂</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Фон из starts.js -->
+    <canvas id="stars"></canvas>
+
+    <!-- Дополнительное красивое свечение -->
+    <div class="aurora">
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+
+
+    <main class="quiz-container">
+
+        <!-- ==================== ВСТУПЛЕНИЕ ==================== -->
+
+        <section id="start-screen" class="screen active">
+
+            <div class="glass-card intro-card">
+
+                <div class="emoji-big">🎂</div>
+
+                <p class="eyebrow">SPECIAL BIRTHDAY EDITION</p>
+
+                <h1>Ну что, именинник?</h1>
+
+                <p class="intro-text">
+                    Мы подготовили для тебя небольшой квиз.
+                    Здесь будут вопросы, которые проверят,
+                    насколько хорошо ты знаешь себя,
+                    своих друзей и нашу общую историю.
+                </p>
+
+                <p class="intro-subtext">
+                    Всего несколько вопросов.<br>
+                    Постарайся не облажаться. 😌
+                </p>
+
+                <button id="start-btn" class="main-button">
+                    Начать квиз →
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- ==================== КВИЗ ==================== -->
+
+        <section id="quiz-screen" class="screen">
+
+            <div class="glass-card quiz-card">
+
+                <div class="quiz-top">
+
+                    <div class="question-number">
+                        ВОПРОС <span id="current-question">1</span>
+                        <span class="muted">/</span>
+                        <span id="total-questions">4</span>
+                    </div>
+
+                    <div class="score">
+                        Очки: <span id="score">0</span>
+                    </div>
+
+                </div>
+
+
+                <div class="progress-container">
+                    <div id="progress-bar" class="progress-bar"></div>
+                </div>
+
+
+                <div id="question-image-container"
+                     class="question-image-container hidden">
+
+                    <img id="question-image"
+                         src=""
+                         alt="Изображение вопроса">
+
+                </div>
+
+
+                <h2 id="question-text" class="question-text">
+                    Здесь будет вопрос
+                </h2>
+
+
+                <div id="answers" class="answers">
+                </div>
+
+
+                <div id="answer-message"
+                     class="answer-message">
+                </div>
+
+
+                <button id="next-btn"
+                        class="main-button next-button hidden">
+
+                    Продолжить →
+
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- ==================== РЕЗУЛЬТАТ ==================== -->
+
+        <section id="result-screen" class="screen">
+
+            <div id="result-card"
+                 class="glass-card result-card">
+
+                <div id="result-icon"
+                     class="result-icon">
+                    🎉
+                </div>
+
+                <p id="result-label"
+                   class="eyebrow">
+
+                    РЕЗУЛЬТАТ
+
+                </p>
+
+                <h1 id="result-title">
+                    Поздравляем!
+                </h1>
+
+                <p id="result-score"
+                   class="result-score">
+
+                    4 / 4
+
+                </p>
+
+                <p id="result-text"
+                   class="result-text">
+
+                    Текст результата
+
+                </p>
+
+
+                <div id="result-gif-container"
+                     class="result-gif hidden">
+
+                    <img id="result-gif"
+                         src=""
+                         alt="GIF">
+
+                </div>
+
+
+                <div class="result-buttons">
+
+                    <!-- Кнопка исправления ошибок -->
+                    <button id="restart-btn"
+                            class="main-button">
+
+                        Исправить ошибки
+
+                    </button>
+
+
+                    <!-- Кнопка запуска поздравления -->
+                    <button id="celebration-btn"
+                            class="main-button celebration-start-button hidden">
+
+                        Начать поздравление 🎉
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- ==================== ПРАЗДНИЧНЫЙ ЭКРАН ==================== -->
+
+
+<section id="celebration-screen">
+
+    <div id="falling-images"></div>
+
+    <!-- Стас -->
+    <img id="stas-image"
+         src="images/Stas.png"
+         alt="Стас">
+
+    <!-- GIF над головой -->
+    <img id="birthday-gif"
+         src="images/b-day.gif"
+         alt="С днём рождения!">
+
+    <audio id="stas-music">
+        <source src="music/Stas.mp3"
+                type="audio/mpeg">
+    </audio>
+
+</section>
+
+
+    <!-- Музыка результата -->
+
+    <audio id="victory-music" loop>
+        <source src="music/victory.mp3"
+                type="audio/mpeg">
+    </audio>
+
+    <audio id="shame-music" loop>
+        <source src="music/shame.mp3"
+                type="audio/mpeg">
+    </audio>
+
+
+    <!-- Твой фон -->
+    <script src="starts.js"></script>
+
+    <!-- Квиз -->
+    <script src="script.js"></script>
+
+</body>
+</html>
